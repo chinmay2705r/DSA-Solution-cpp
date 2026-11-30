@@ -1,4 +1,3 @@
-
 class Solution {
 private:
     vector<int> parent;
