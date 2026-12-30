@@ -5,7 +5,6 @@ public:
         for (const string& s : arr) {
             ++freq[s];
         }
-
         for (const string& s : arr) {
             if (freq[s] == 1) {
                 --k;
@@ -14,7 +13,6 @@ public:
                 }
             }
         }
-
         return "";
     }
 };
